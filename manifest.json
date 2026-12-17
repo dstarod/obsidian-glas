@@ -1,0 +1,9 @@
+{
+  "id": "glas-publisher",
+  "name": "GLAS Publisher",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Create and publish GLAS drafts from your notes.",
+  "author": "",
+  "isDesktopOnly": false
+}
